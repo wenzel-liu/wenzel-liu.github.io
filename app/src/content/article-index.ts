@@ -1,6 +1,21 @@
 // Generated from _content by npm run content:generate. No article bodies are shipped here.
 export const articleIndex = [
   {
+    "title": "留缝的墙：我为什么改变了对中外互联网隔绝的看法",
+    "collection": "sci-industrialist",
+    "slug": "a-wall-with-gaps",
+    "date": "2026-12-03",
+    "lang": "zh-CN",
+    "category": "Internet governance",
+    "description": "这道墙的合理性，恰恰在它留的缝上。",
+    "tags": [
+      "互联网治理",
+      "社交平台",
+      "信息传播"
+    ],
+    "path": "sci-industrialist/a-wall-with-gaps/index.html"
+  },
+  {
     "title": "Sci-Industrialist 图标背后的想法",
     "collection": "sci-industrialist",
     "slug": "the-idea-behind-the-symbol",
