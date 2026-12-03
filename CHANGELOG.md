@@ -8,6 +8,12 @@ This log summarizes website updates in reverse merge order, using Japan Standard
 
 ## 当前仓库 / Current repository: wenzel-liu.github.io
 
+### 2026-12-03 · [PR #6](https://github.com/wenzel-liu/wenzel-liu.github.io/pull/6) · 发表《留缝的墙》 / Publish “A Wall with Gaps”
+
+在 Sci-Industrialist 栏目发表《留缝的墙：我为什么改变了对中外互联网隔绝的看法》，保留作者定稿的标题与 20 段正文，并更新博客列表及搜索索引。
+
+Published the Chinese essay “A Wall with Gaps” in Sci-Industrialist. The article preserves the title and all 20 paragraphs of the final manuscript and appears in the blog listings and search indexes.
+
 ### 2026-10-30 · [PR #5](https://github.com/wenzel-liu/wenzel-liu.github.io/pull/5) · 中英双语仓库说明与 PR 历史 / Bilingual repository documentation and PR history
 
 **中文：** 用中英文补充 README，介绍网站、搜索和维护方式。汇总当前仓库与迁移前 `lwh` 仓库的全部已合并 PR，逐条说明更新内容，并注明后来调整过的设计。增加后续维护双语记录的约定；本次仅修改文档。

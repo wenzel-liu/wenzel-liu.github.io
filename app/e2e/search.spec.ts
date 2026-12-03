@@ -30,7 +30,7 @@ test('global search loads on demand, finds pages and body text, and supports key
 
 for (const collection of [
   { path: 'medprism', title: 'MedPrism', query: '礼来', count: 3 },
-  { path: 'sci-industrialist', title: 'Sci-Industrialist', query: 'American Factory', count: 6 },
+  { path: 'sci-industrialist', title: 'Sci-Industrialist', query: 'American Factory', count: 7 },
   { path: 'notes', title: 'Notes & essays', query: '口述', count: 5 }
 ]) {
   test(`${collection.title} searches only its own articles and restores the full list`, async ({ page }) => {
@@ -135,7 +135,7 @@ test('search remains usable on a narrow dark article page without obscuring navi
 
 test('all generated search destinations exist and collection indexes are isolated', async ({ request }) => {
   const index = await (await request.get('/search/index.json')).json();
-  expect(index).toHaveLength(22);
+  expect(index).toHaveLength(23);
   expect(new Set(index.map((item: { path: string }) => item.path)).size).toBe(index.length);
   for (const item of index) {
     expect((await request.get('/' + item.path)).ok()).toBe(true);

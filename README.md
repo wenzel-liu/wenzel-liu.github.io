@@ -16,6 +16,7 @@ These are merged updates in the current repository, dated in Japan Standard Time
 
 | 合并日期 / Merged | PR | 中文摘要 | English summary |
 | --- | --- | --- | --- |
+| 2026-12-03 | [#6](https://github.com/wenzel-liu/wenzel-liu.github.io/pull/6) | 在 Sci-Industrialist 栏目发表《留缝的墙》，并更新博客列表与搜索索引。 | Published “A Wall with Gaps” in Sci-Industrialist and updated the blog listings and search indexes. |
 | 2026-10-30 | [#5](https://github.com/wenzel-liu/wenzel-liu.github.io/pull/5) | 补充中英双语仓库说明与完整 PR 更新记录，并约定后续记录方式。 | Added bilingual repository documentation, the complete PR changelog, and guidance for future update notes. |
 | 2026-10-30 | [#4](https://github.com/wenzel-liu/wenzel-liu.github.io/pull/4) | 新增全站与栏目内搜索；修复点击跳转，并自动定位到文章标题或对应列表条目。 | Added global and collection search, reliable result navigation, and automatic positioning at article titles or matching entries. |
 | 2026-10-29 | [#3](https://github.com/wenzel-liu/wenzel-liu.github.io/pull/3) | 新增公开随笔、独立 Notes 栏目与栏目图标，清理旧示例文章。 | Added public journal entries, a dedicated Notes collection, and collection branding; removed old sample posts. |
