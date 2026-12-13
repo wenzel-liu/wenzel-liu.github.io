@@ -16,6 +16,7 @@ These are merged updates in the current repository, dated in Japan Standard Time
 
 | 合并日期 / Merged | PR | 中文摘要 | English summary |
 | --- | --- | --- | --- |
+| 2026-12-13 | [#8](https://github.com/wenzel-liu/wenzel-liu.github.io/pull/8) | 将 Sci-Industrialist 副标题改为“产业、社会与自我”。 | Updated the Sci-Industrialist subtitle to “Industry, Society & the Self.” |
 | 2026-12-13 | [#7](https://github.com/wenzel-liu/wenzel-liu.github.io/pull/7) | 发表《读了这么多年的书，我究竟陶冶了什么情操？》，更新 Sci-Industrialist 简介和搜索索引。 | Published “What Has Reading Taught Me?” and updated the Sci-Industrialist description and search indexes. |
 | 2026-12-03 | [#6](https://github.com/wenzel-liu/wenzel-liu.github.io/pull/6) | 在 Sci-Industrialist 栏目发表《留缝的墙》，并更新博客列表与搜索索引。 | Published “A Wall with Gaps” in Sci-Industrialist and updated the blog listings and search indexes. |
 | 2026-10-30 | [#5](https://github.com/wenzel-liu/wenzel-liu.github.io/pull/5) | 补充中英双语仓库说明与完整 PR 更新记录，并约定后续记录方式。 | Added bilingual repository documentation, the complete PR changelog, and guidance for future update notes. |

@@ -8,6 +8,12 @@ This log summarizes website updates in reverse merge order, using Japan Standard
 
 ## 当前仓库 / Current repository: wenzel-liu.github.io
 
+### 2026-12-13 · [PR #8](https://github.com/wenzel-liu/wenzel-liu.github.io/pull/8) · 更新 Sci-Industrialist 副标题 / Update the Sci-Industrialist subtitle
+
+首页、博客列表和栏目页现统一使用 *Industry, Society & the Self*（产业、社会与自我），涵盖工业生产、社会制度和个人思考。同步更新站内搜索，保留原有简介和文章。
+
+The homepage, Blogs and collection page now use *Industry, Society & the Self* to reflect the range of essays on production, institutions and personal reflection. Site search uses the same subtitle. The collection description and articles are unchanged.
+
 ### 2026-12-13 · [PR #7](https://github.com/wenzel-liu/wenzel-liu.github.io/pull/7) · 发表《读了这么多年的书，我究竟陶冶了什么情操？》 / Publish “What Has Reading Taught Me?”
 
 在 Sci-Industrialist 发表中文随笔，保留诗词分行、《祭侄文稿》配图和四处引文链接。同步更新首页、博客列表和栏目页的英文简介，加入阅读、研究和日常经验对思考方式的影响，并刷新全站及栏目搜索索引。
