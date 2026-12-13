@@ -11,9 +11,9 @@ export const collections = {
     title: 'Sci-Industrialist',
     subtitle: 'Technology, Manufacturing & Historical Materialism',
     kicker: 'Ideas & industry',
-    description: 'Essays and reading notes on industrial change, institutions, labor, and the material conditions behind them.',
+    description: 'Essays on how technology and institutions shape the way we work, and how reading, research, and everyday experience change the way we think.',
     path: 'sci-industrialist/',
-    tags: ['Industry', 'Political Economy']
+    tags: ['Industry', 'Political Economy', 'Reading', 'Research']
   },
   notes: {
     title: 'Notes & essays',

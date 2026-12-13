@@ -8,6 +8,12 @@ This log summarizes website updates in reverse merge order, using Japan Standard
 
 ## 当前仓库 / Current repository: wenzel-liu.github.io
 
+### 2026-12-13 · [PR #7](https://github.com/wenzel-liu/wenzel-liu.github.io/pull/7) · 发表《读了这么多年的书，我究竟陶冶了什么情操？》 / Publish “What Has Reading Taught Me?”
+
+在 Sci-Industrialist 发表中文随笔，保留诗词分行、《祭侄文稿》配图和四处引文链接。同步更新首页、博客列表和栏目页的英文简介，加入阅读、研究和日常经验对思考方式的影响，并刷新全站及栏目搜索索引。
+
+Published a Chinese essay in Sci-Industrialist with the original verse breaks, calligraphy image and four source links. Updated the collection description on the homepage, Blogs and Sci-Industrialist to include how reading, research and everyday experience shape our thinking. Refreshed both site and collection search indexes.
+
 ### 2026-12-03 · [PR #6](https://github.com/wenzel-liu/wenzel-liu.github.io/pull/6) · 发表《留缝的墙》 / Publish “A Wall with Gaps”
 
 在 Sci-Industrialist 栏目发表《留缝的墙：我为什么改变了对中外互联网隔绝的看法》，保留作者定稿的标题与 20 段正文，并更新博客列表及搜索索引。

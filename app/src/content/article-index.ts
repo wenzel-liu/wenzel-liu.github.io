@@ -1,6 +1,22 @@
 // Generated from _content by npm run content:generate. No article bodies are shipped here.
 export const articleIndex = [
   {
+    "title": "读了这么多年的书，我究竟陶冶了什么情操？",
+    "collection": "sci-industrialist",
+    "slug": "what-reading-has-taught-me",
+    "date": "2026-12-13",
+    "lang": "zh-CN",
+    "category": "Reading & reflection",
+    "description": "但是，我总不能非得等到找到了工作，才觉得台场的月亮好看吧？",
+    "tags": [
+      "陶冶情操",
+      "古诗词",
+      "学习与研究",
+      "职场"
+    ],
+    "path": "sci-industrialist/what-reading-has-taught-me/index.html"
+  },
+  {
     "title": "留缝的墙：我为什么改变了对中外互联网隔绝的看法",
     "collection": "sci-industrialist",
     "slug": "a-wall-with-gaps",
