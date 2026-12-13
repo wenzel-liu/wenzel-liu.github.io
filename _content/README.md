@@ -7,7 +7,7 @@ The Blogs page places MedPrism and Sci-Industrialist collections above personal 
 ## Collections
 
 - `medprism/`: biopharma and medical research articles.
-- `sci-industrialist/`: technology, manufacturing, institutions, and historical materialism.
+- `sci-industrialist/`: technology, manufacturing, institutions, and historical materialism, along with essays on reading, research, and personal experience.
 - `notes/`: personal notes and everyday life. The Blogs page previews the latest three entries; its Notes & essays heading and "View all" link open the complete collection at `/notes/`.
 
 Each new article is a Markdown file with a short header:
