@@ -9,7 +9,7 @@ export const collections = {
   },
   'sci-industrialist': {
     title: 'Sci-Industrialist',
-    subtitle: 'Technology, Manufacturing & Historical Materialism',
+    subtitle: 'Industry, Society & the Self',
     kicker: 'Ideas & industry',
     description: 'Essays on how technology and institutions shape the way we work, and how reading, research, and everyday experience change the way we think.',
     path: 'sci-industrialist/',

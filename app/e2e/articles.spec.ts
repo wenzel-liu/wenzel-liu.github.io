@@ -6,7 +6,7 @@ test('writing cards use local collections with italic subtitles', async ({ page 
     await page.goto(file);
     for (const [title, subtitle, route] of [
       ['MedPrism', 'Biopharma Insight', 'medprism/'],
-      ['Sci-Industrialist', 'Technology, Manufacturing & Historical Materialism', 'sci-industrialist/']
+      ['Sci-Industrialist', 'Industry, Society & the Self', 'sci-industrialist/']
     ]) {
       const card = page.locator('.portfolio-collection-card').filter({ has: page.getByRole('heading', { name: title, exact: true }) });
       await expect(card.locator('em')).toHaveText(subtitle);
